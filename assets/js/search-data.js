@@ -44,8 +44,14 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-honored-with-the-silver-medal-8th-place-in-sjtu-zjuctf-2025",
           title: 'I am honored with the silver medal (8th place) in SJTU×ZJUCTF 2025!',
           description: "",
-          section: "News",},{id: "news-my-personal-fediverse-pleroma-instance-is-now-live-at-fedi-yijia-ma",
-          title: 'My personal Fediverse (Pleroma) instance is now live at fedi.yijia.ma!',
+          section: "News",},{id: "news-my-personal-fediverse-pleroma-instance-is-now-live",
+          title: 'My personal Fediverse (Pleroma) instance is now live!',
+          description: "",
+          section: "News",},{id: "news-our-paper-attest-the-whole-verify-incrementally-whole-program-integrity-via-lazy-verification-in-trusted-execution-environments-is-accepted-to-acm-ccs-2026",
+          title: 'Our paper, Attest the Whole, Verify Incrementally: Whole-Program Integrity via Lazy Verification in...',
+          description: "",
+          section: "News",},{id: "news-starting-a-new-chapter-in-boston-as-a-visiting-student-researcher-working-with-prof-ziming-zhao",
+          title: 'Starting a new chapter in Boston as a visiting student researcher working with...',
           description: "",
           section: "News",},{
         id: 'social-cv',
@@ -67,20 +73,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://github.com/Riversity", "_blank");
-        },
-      },{
-        id: 'social-mastodon',
-        title: 'Mastodon',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://mastodon.social/@riversity", "_blank");
-        },
-      },{
-        id: 'social-x',
-        title: 'X',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://twitter.com/yihjiamaa", "_blank");
         },
       },{
       id: 'light-theme',
