@@ -27,12 +27,22 @@ announcements:
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a 3<sup>rd</sup>-year undergraduate student at **ACM Honors Class, Shanghai Jiao Tong University** majoring in Computer Science.
+I am a 4<sup>th</sup>-year undergraduate student at **ACM Honors Class, Shanghai Jiao Tong University** majoring in Computer Science.
 
-My research interests lie in the field of **computer security**, with a particular focus on **secure systems** and **secure computation**.
+My research interests lie in **computer security**, with a particular focus on **systems security** and **hardware security**.
 
+I view mechanisms such as hardware-based Trusted Execution Environments (TEEs), cryptographic constructions, and oblivious architectures as primitives for building systems that preserve privacy and integrity.
+
+I am interested in understanding what these primitives actually guarantee, identifying and analyzing their limitations and potential vulnerabilities, such as those arising from physical and microarchitectural side channels, and designing architectures and protocols that compose these primitives into systems whose security holds in practice.
+
+<!-- 
 I am broadly interested in the **architectures, protocols, and cryptographic foundations** that ensure confidentiality and integrity. I am currently exploring methods for achieving privacy and integrity, including **Trusted Execution Environments (TEEs)**, cryptographic techniques, oblivious data structures, and I am also interested in potential vulnerabilities and exploitations in such systems.
 
 Under the supervision of [Prof. Guoxing Chen](https://donnod.github.io/) at SJTU, I have been conducting research on performance acceleration for TEEs and Oblivious RAMs. Currently, we are developing a framework to accelerate the loading and attestation of memory-intensive enclave applications.
+-->
 
-I am seeking a research internship opportunity for Summer and Fall 2026. In the future, I plan to pursue a Ph.D. in Computer Science, beginning in Fall 2027. Please feel free to contact me if you are interested!
+Under the supervision of [Prof. Guoxing Chen](https://donnod.github.io/) at SJTU, I have been conducting research on performance acceleration for TEEs and Oblivious RAMs. We developed a framework **GAZE** to accelerate the loading and attestation of memory-intensive enclave applications. The work was published at **CCS '26**.
+
+I am currently a visiting student in Prof. Ziming Zhao's lab, developing a black-box fuzzing framework for embedded firmware that derives coverage feedback from a chip's electromagnetic (EM) side channel instead of source or binary instrumentation.
+
+In the future, I plan to pursue a M.S. in Computer Science, beginning in Fall 2027. Please feel free to contact me if you are interested!

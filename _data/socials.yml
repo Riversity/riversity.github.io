@@ -26,7 +26,7 @@ github_username: Riversity
 # lattes_id: # your ID on Lattes (Brazilian Lattes CV)
 # leetcode_id: # your LeetCode id
 # linkedin_username: # your LinkedIn user name
-mastodon_username: mastodon.social/@riversity
+# mastodon_username: mastodon.social/@riversity
 # your mastodon instance+username in the format instance.tld/@username
 # medium_username: # your Medium username
 # orcid_id: # your ORCID ID
@@ -49,7 +49,7 @@ mastodon_username: mastodon.social/@riversity
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
-x_username: yihjiamaa
+# x_username: yihjiamaa
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
 # custom_social: # can be any name here other than the ones already defined above
